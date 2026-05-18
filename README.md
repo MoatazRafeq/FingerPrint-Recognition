@@ -19,12 +19,12 @@ It is designed as an educational and practical implementation to understand:
 ---
 
 ##  Key Features
-- ✅ Fingerprint Enrollment
-- ✅ Fingerprint Authentication
-- ✅ Minutiae Extraction (Ridge Endings & Bifurcations)
-- ✅ Noise filtering and false minutiae removal
-- ✅ MATLAB Graphical User Interface (GUI)
-- ✅ Local text‑based fingerprint database
+-  Fingerprint Enrollment
+-  Fingerprint Authentication
+-  Minutiae Extraction (Ridge Endings & Bifurcations)
+-  Noise filtering and false minutiae removal
+-  MATLAB Graphical User Interface (GUI)
+-  Local text‑based fingerprint database
 
 ---
 
